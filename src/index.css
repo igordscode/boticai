@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-botica-green: #10B981;
+  --color-botica-dark: #1e293b;
+  --color-botica-light: #f8fafc;
+  --font-family-inter: 'Inter', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family-inter);
+  -webkit-font-smoothing: antialiased;
+}
